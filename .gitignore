@@ -5,7 +5,7 @@ package-lock.json
 yarn.lock
 pnpm-lock.yaml
 
-
+/tmp
 
 # Environment variables
 .env
