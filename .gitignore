@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+template_node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Temporary files
+tmp/
+logs/
+*.log
+*.pid
+*.seed
+*.pid.lock
+
+# PM2
+.pm2/
+
+# Build outputs
+dist/
+build/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# NPM cache
+.npm/
+

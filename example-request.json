@@ -1,0 +1,13 @@
+{
+  "id": "chat-example-123",
+  "files": [
+    {
+      "path": "src/App.jsx",
+      "type": "file",
+      "content": "import React from 'react';\nimport { BrowserRouter as Router, Routes, Route, Link } from 'react-router';\n\nfunction Home() {\n  return (\n    <div className=\"p-8\">\n      <h1 className=\"text-4xl font-bold text-blue-600\">Welcome to Preview</h1>\n      <p className=\"mt-4 text-gray-600\">This is a sample React app built with Vite</p>\n      <Link to=\"/about\" className=\"mt-4 inline-block text-blue-500 hover:underline\">Go to About</Link>\n    </div>\n  );\n}\n\nfunction About() {\n  return (\n    <div className=\"p-8\">\n      <h1 className=\"text-4xl font-bold text-green-600\">About Page</h1>\n      <p className=\"mt-4 text-gray-600\">This is the about page</p>\n      <Link to=\"/\" className=\"mt-4 inline-block text-blue-500 hover:underline\">Go to Home</Link>\n    </div>\n  );\n}\n\nexport default function App() {\n  return (\n    <Router>\n      <Routes>\n        <Route path=\"/\" element={<Home />} />\n        <Route path=\"/about\" element={<About />} />\n      </Routes>\n    </Router>\n  );\n}"
+    }
+  ],
+  "isBeta": false,
+  "env": {}
+}
+
